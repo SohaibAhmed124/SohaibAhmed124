@@ -1,13 +1,35 @@
-# Hi, I’m Sohaib Ahmed
+<p align="center">
+  <img src="assets/profile-banner.png" alt="" width="100%">
+</p>
 
-I build mobile apps with React Native and web apps with Astro and Next.js. I also build AI agents and automation workflows, and handle DevOps and deployment for websites, apps, and agentic workflows.
+<h1 align="center">Sohaib Ahmed</h1>
+
+<p align="center"><strong>Software Developer</strong></p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sohaib-ahmed-python"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0969DA?style=for-the-badge" alt="Connect with Sohaib on LinkedIn"></a>
+  <a href="https://github.com/SohaibAhmed124?tab=repositories"><img src="https://img.shields.io/badge/Explore%20my%20repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore Sohaib’s GitHub repositories"></a>
+</p>
+
+I build and deploy web and mobile apps, and develop AI agents and workflows for research and content publishing.
+
+## Areas of work
+
+- **Web development** · Astro and Next.js
+- **Mobile development** · React Native
+- **AI agents and automation** · Python, Pydantic AI, OpenAI API, Gradio, and n8n
+- **DevOps** · Deployment for websites, apps, and agentic workflows
 
 ## Selected projects
 
-- [**RNLeafletTrackingApp**](https://github.com/SohaibAhmed124/RNLeafletTrackingApp) is a React Native tracking app.
-- [**Deep Research Agent**](https://github.com/SohaibAhmed124/Pydantic_Deep_Research_Agent) breaks a research question into smaller questions, searches the web, and generates a report with source citations. Its Gradio interface shows tool activity as the agent runs.
-- **LinkedIn Post Automation** is an n8n workflow that reads a draft from Google Sheets, formats and publishes it on LinkedIn, then records the post in the sheet.
+### [RNLeafletTrackingApp](https://github.com/SohaibAhmed124/RNLeafletTrackingApp)
 
-## Tools I work with
+A React Native app for map-based tracking.
 
-React Native · Astro · Next.js · Python · Pydantic AI · OpenAI API · Gradio · n8n
+### [Deep Research Agent](https://github.com/SohaibAhmed124/Pydantic_Deep_Research_Agent)
+
+A Pydantic AI agent that breaks research questions into smaller queries, searches the web, and produces reports with citations. Its Gradio interface shows tool activity as the agent runs.
+
+### LinkedIn Post Automation
+
+An n8n workflow that reads drafts from Google Sheets, formats and publishes them on LinkedIn, and logs the posts back in the sheet.
