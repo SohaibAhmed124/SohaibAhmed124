@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="assets/profile-banner.png" alt="" width="100%">
-</p>
+</p> -->
 
 <h1 align="center">Sohaib Ahmed</h1>
 
